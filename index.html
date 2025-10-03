@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhumithaa | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li> 
+        <li><a href="#resume">Resume</a></li>
+      </ul>
+    </nav>
+    <div class="contact-button-wrapper">
+      <a href="contact.html" class="contact-btn">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="typing">MADHU</h1>
+      <p>Aspiring Data Analyst | Passionate about AI & Innovation</p>
+      <p>Transforming data into impactful solutions</p>
+      <a href="#projects" class="hero-btn">Projects</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images/profile.JPG" alt="Photo of Me" />
+      </div>
+      <div class="about-text">
+        <h2 class="intro-title">Get to know me!</h2>
+        <p> I am currently pursuing a Master of Science in Big Data Science at Queen Mary University of London, where I am building a strong foundation in advanced data analytics and large-scale data processing. My coursework includes Data Mining, Machine Learning, Natural Language Processing, Neural Networks, and Big Data Processing, through which I have gained practical experience in developing predictive models, working with real-world datasets, and utilizing tools such as Python, Spark, and TensorFlow. This program has sharpened my ability to approach complex problems analytically and creatively, and I am particularly interested in applying data science solutions to real-world challenges in sectors such as finance, healthcare, and sustainability.</p>
+        <p> I completed my undergraduate studies in Textile Engineering at Alagappa College of Technology, where I gained a strong foundation in material science, textile manufacturing, and quality control. During this time, I interned at two textile industries, where I worked with production and quality data to identify inefficiencies and propose data-driven solutions to real-world operational challenges. These experiences enhanced my technical and analytical skills while sparking a deep interest in the application of data science within industrial settings, ultimately guiding my decision to pursue a master’s degree in Big Data Science.</p>
+        <p>With a blend of engineering expertise and advanced data science training, I am well-positioned to bridge the gap between domain knowledge and data-driven insight. I am eager to apply my analytical skills and technical proficiency to uncover meaningful patterns, support strategic decision-making, and drive measurable impact as a data analyst. </p>
+      </div>
+    </div>
+  </section>
+
+ 
+   <!-- Projects Section -->
+  <section id="projects" class="project-section">
+    <div class="project-container">
+      <div class="project-image">
+        <img src="images/fabric_image.png" alt="Fabric Defect Detection Demo" />
+      </div>
+      <div class="project-details">
+        <h2>Project: Fabric Defect Detection</h2>
+        <p>
+          This project focuses on automating fabric defect detection using Deep Learning models. 
+          I built a pipeline combining a custom CNN-based binary classifier and YOLOv8 for defect 
+          localization, trained on the TILDA textile dataset. The system accurately classifies 
+          fabrics as defective or clean and highlights defect regions with bounding boxes. 
+          The final solution was deployed using a Streamlit app for real-time inference, 
+          enabling industry-ready quality inspection.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/Madhu130702/Fabric-Defect-Detection" class="project-btn" target="_blank">
+            View on GitHub
+          </a>
+          <a href="https://fabric-defect-detection-bdwv5baqpvsavwcvcxmwxb.streamlit.app/" class="project-btn" target="_blank">
+            Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Weather App -->
+  <div class="project-container">
+    <div class="project-image">
+      <!-- Add a screenshot to /images and update the filename below -->
+      <img src="images/Weather.png" alt="Weather App Preview" />
+    </div>
+    <div class="project-details">
+      <h2>Project: Weather App</h2>
+      <p>
+        A responsive weather dashboard that fetches real-time conditions and forecasts from a weather API, 
+        featuring city search, unit toggle, and clean cards for current and upcoming weather.
+      </p>
+      <div class="project-links">
+        <a href="https://madhu130702.github.io/Weather/" class="project-btn" target="_blank">Live Site</a>
+        <a href="https://github.com/Madhu130702/Weather" class="project-btn" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Calculator Webpage -->
+<div class="project-container">
+  <div class="project-image">
+    <!-- Put a screenshot at /images/calculator.png (case-sensitive) -->
+    <img src="images/calculator.png" alt="Calculator App Preview" />
+  </div>
+  <div class="project-details">
+    <h2>Project: Calculator</h2>
+    <p>
+      A responsive, accessible calculator built with HTML, CSS, and JavaScript.
+      Supports chained operations, keyboard input, delete/clear controls, and an
+      ARIA-live display for screen readers.
+    </p>
+    <div class="project-links">
+      <!-- TODO: replace with your actual links -->
+      <a href="https://madhu130702.github.io/Calculator/" class="project-btn" target="_blank">Live Site</a>
+      <a href="https://madhu130702.github.io/Calculator/" class="project-btn" target="_blank">View on GitHub</a>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Skills Section -->
+  <section class="skills-section" id="skills">
+    <h2 class="section-title">My Core Skills</h2>
+    <div class="skills-grid">
+      <!-- Skill Card 1 -->
+      <div class="skill-container">
+        <div class="skill-box">
+          <div class="front" style="background-image: url('images/tool.jpeg');">
+            <h2>TOOLS</h2>
+          </div>
+          <div class="back">
+            <ul>
+              <li>Python</li>
+              <li>Excel</li>
+              <li>SQL</li>
+              <li>Power BI</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Card 2 -->
+      <div class="skill-container">
+        <div class="skill-box">
+          <div class="front" style="background-image: url('images/Analysis.jpeg');">
+            <h2>ANALYSIS</h2>
+          </div>
+          <div class="back">
+            <ul>
+              <li>Market Study</li>
+              <li>Data Cleaning</li>
+              <li>Visualization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Card 3 -->
+      <div class="skill-container">
+        <div class="skill-box">
+          <div class="front" style="background-image: url('images/Big Data.jpeg');">
+            <h2>BIG DATA</h2>
+          </div>
+          <div class="back">
+            <ul>
+              <li>Hadoop</li>
+              <li>Spark</li>
+              <li>NoSQL</li>
+              <li>Data Lakes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Card 4 -->
+      <div class="skill-container">
+        <div class="skill-box">
+          <div class="front" style="background-image: url('images/Soft Skills.jpeg');">
+            <h2>SOFT SKILLS</h2>
+          </div>
+          <div class="back">
+            <ul>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Leadership</li>
+              <li>Adaptability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section class="resume-section" id="resume">
+    <h2 class="resume-title">My Resume</h2>
+    <div class="resume-wrapper">
+      <div class="pdf-container">
+        <embed src="documents/resume.pdf" type="application/pdf" width="100%" height="600px" />
+      </div>
+      <a href="documents/resume.pdf" download class="download-btn">Download Resume (PDF)</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Madhumithaa. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
